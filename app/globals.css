@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-950: var(--brand-950);
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Base structural CSS */
+:root {
+  --background: #ffffff;
+  --foreground: var(--brand-950);
+}
+
+/* 1. MINT THEME (Default) */
+:root, [data-theme="mint"] {
+  --primary: #98FB98;
+  --primary-hover: #79f079;
+  --primary-foreground: #022c22; /* High contrast dark green text on mint bg */
+  
+  --brand-50: #f7fdf7;
+  --brand-100: #d1fada;
+  --brand-200: #a7f3d0;
+  --brand-300: #6ee7b7;
+  
+  --brand-800: #0f766e;
+  --brand-900: #115e59;
+  --brand-950: #022c22;
+  
+  --background: #ffffff;
+}
+
+/* 2. PINK THEME */
+[data-theme="pink"] {
+  --primary: #fbcfe8;
+  --primary-hover: #f9a8d4;
+  --primary-foreground: #4c0519; /* High contrast dark burgundy on pink */
+  
+  --brand-50: #fdf2f8;
+  --brand-100: #fce7f3;
+  --brand-200: #fbcfe8;
+  --brand-300: #f9a8d4;
+  
+  --brand-800: #9f1239;
+  --brand-900: #831843;
+  --brand-950: #4c0519;
+  
+  --background: #fffafa;
+}
+
+/* 3. BLUE THEME */
+[data-theme="blue"] {
+  --primary: #93c5fd;
+  --primary-hover: #60a5fa;
+  --primary-foreground: #172554; /* Navy on sky blue */
+  
+  --brand-50: #eff6ff;
+  --brand-100: #dbeafe;
+  --brand-200: #bfdbfe;
+  --brand-300: #93c5fd;
+  
+  --brand-800: #1e40af;
+  --brand-900: #1e3a8a;
+  --brand-950: #172554;
+  
+  --background: #f8fafc;
+}
+
+/* 4. YELLOW THEME */
+[data-theme="yellow"] {
+  --primary: #fde047;
+  --primary-hover: #facc15;
+  --primary-foreground: #422006; /* Dark brown on yellow */
+  
+  --brand-50: #fefce8;
+  --brand-100: #fef9c3;
+  --brand-200: #fef08a;
+  --brand-300: #fde047;
+  
+  --brand-800: #854d0e;
+  --brand-900: #713f12;
+  --brand-950: #422006;
+  
+  --background: #fffdf5;
+}
+
+/* 5. BLACK THEME (Dark Mode) */
+[data-theme="black"] {
+  --primary: #ffffff;
+  --primary-hover: #e2e8f0;
+  --primary-foreground: #000000; /* Black text on white buttons */
+  
+  --brand-50: #1e293b;
+  --brand-100: #334155;
+  --brand-200: #475569;
+  --brand-300: #64748b;
+  
+  --brand-800: #f1f5f9;
+  --brand-900: #f8fafc;
+  --brand-950: #ffffff;
+  
+  --background: #09090b;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
